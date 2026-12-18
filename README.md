@@ -1,4 +1,4 @@
-# Video Reference Breakdown
+# Video Reference Breakdown by Hanzla
 
 Extract pacing, framing, typography and sound principles from a reference for an original production.
 
